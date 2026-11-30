@@ -57,6 +57,27 @@ import UIKit
         #expect(editor.textStorage.string == "abc" || editor.textStorage.string == "")
     }
 
+    /// An import that lands mid-composition ends it first: the composed text is kept once and the attachment lands.
+    @Test func importDuringCompositionEndsItFirst() async throws {
+        let editor = makeEditor("abc\n\nmore")
+        editor.selectedRange = NSRange(location: 3, length: 0)
+        editor.importFiles = { _ in
+            try? await Task.sleep(for: .milliseconds(200))
+            return ["[x.pdf](feather://attachment/01X)"]
+        }
+        editor.requestAttachment(.files)
+        editor.attachPicked([try madeFile()], cleaningUp: [])
+        editor.selectedRange = NSRange(location: 9, length: 0)
+        editor.setMarkedText("か", selectedRange: NSRange(location: 1, length: 0))
+        #expect(editor.isComposing)
+        #expect(await waitFor({ editor.textStorage.string.contains("01X") }, timeout: asyncDeadline))
+        #expect(editor.markedTextRange == nil)
+        #expect(!editor.isComposing)
+        let text = editor.textStorage.string
+        #expect(text.components(separatedBy: "か").count == 2, "the composed character is kept exactly once")
+        #expect(text.hasSuffix("moreか"))
+    }
+
     /// Opening another note mid-composition ends it, and the new note is styled.
     @Test func loadDuringCompositionStylesTheNewNote() {
         let editor = makeEditor("intro")
