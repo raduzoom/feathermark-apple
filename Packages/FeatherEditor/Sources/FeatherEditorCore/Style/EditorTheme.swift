@@ -38,7 +38,7 @@ public struct EditorTheme: @unchecked Sendable {
             hidden: .systemFont(ofSize: 0.01),
             textBody: dynamic(0x1C2B3E, 0xDDE6E1), textPrimary: dynamic(0x13243A, 0xECF2EE),
             textSecondary: dynamic(0x3E4C5A, 0xA4B1BC), textPlaceholder: dynamic(0x6E7B88, 0x8C99A4),
-            accent: dynamic(0x1F7A55, 0x6FD3A3), accentFill: dynamic(0x1F7A55, 0x4FBF8A), marker: dynamic(0x3F6F57, 0x8CCBAA),
+            accent: dynamic(0x1C6E4D, 0x6FD3A3), accentFill: dynamic(0x1F7A55, 0x4FBF8A), marker: dynamic(0x3F6F57, 0x8CCBAA),
             inlineCodeBackground: dynamic(0x1F7A55, 0x6FD3A3, 0.10, 0.14), quoteBackground: dynamic(0xFFFFFF, 0xFFFFFF, 0.55, 0.06),
             codeBackground: dynamic(0x16263B, 0x060E14, 1, 0.70), codeText: dynamic(0xE3EEE8, 0xE3EEE8),
             hairline: dynamic(0x13243A, 0xFFFFFF, 0.16, 0.16), unrenderedBackground: dynamic(0x13243A, 0xFFFFFF, 0.04, 0.04),

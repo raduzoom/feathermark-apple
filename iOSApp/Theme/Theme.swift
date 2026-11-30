@@ -15,7 +15,7 @@ enum Theme {
     // Colour
     static let ink = color(0x13243A, 0xECF2EE)
     static let textSecondary = color(0x3E4C5A, 0xA4B1BC)
-    static let accent = color(0x1F7A55, 0x6FD3A3)
+    static let accent = color(0x1C6E4D, 0x6FD3A3)
     static let accentTint = color(0x1F7A55, 0x6FD3A3, 0.14, 0.18)
     /// Navy fill: only the screen's main action (universal/AGENTS.md "Visual design").
     static let primaryFill = color(0x13243A, 0x6FD3A3)

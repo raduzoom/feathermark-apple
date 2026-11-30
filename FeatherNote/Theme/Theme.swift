@@ -30,7 +30,7 @@ enum Theme {
     static let textBody = dynamic(hex(0x1C2B3E), hex(0xDDE6E1))
     static let textSecondary = dynamic(hex(0x3E4C5A), hex(0xA4B1BC))
     static let textPlaceholder = dynamic(hex(0x6E7B88), hex(0x8C99A4))
-    static let accent = dynamic(hex(0x1F7A55), hex(0x6FD3A3))
+    static let accent = dynamic(hex(0x1C6E4D), hex(0x6FD3A3))
     static let accentTint = dynamic(rgba(31, 122, 85, 0.12), rgba(111, 211, 163, 0.16))
     static let accentOnTint = dynamic(hex(0x16603F), hex(0x94E2BC))
     static let actionPrimary = dynamic(hex(0x13243A), hex(0xD3EEDF))
@@ -48,7 +48,7 @@ enum Theme {
 
     // NSColor versions for the AppKit text view.
     static let textBodyNS = NSColor(name: nil) { $0.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua ? hex(0xDDE6E1) : hex(0x1C2B3E) }
-    static let accentNS = NSColor(name: nil) { $0.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua ? hex(0x6FD3A3) : hex(0x1F7A55) }
+    static let accentNS = NSColor(name: nil) { $0.bestMatch(from: [.darkAqua, .aqua]) == .darkAqua ? hex(0x6FD3A3) : hex(0x1C6E4D) }
 
     // Type (tokens "type.*", desktop sizes)
     static let noteTitle = Font.system(size: 44, weight: .bold, design: .serif)
